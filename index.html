@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediSlot|CLINICAL-APPOINTMENT-SCHEDULER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header class="site-header">
+        <nav>
+             <div class="nav-container">
+                <a href="#"><img src="MediSlot-logo.png" alt="MediSlot-logo" class="logo"></a>
+             </div>
+             <ul class="nav-links">
+                <li><a href="#home-section">Home page</a></li>
+                <li><a href="#about-us-section">about-us</a></li>
+                <li><a href="#services-section">Our Services</a></li>
+                <li><a href="#contact-section">Contact us</a></li>
+             </ul>
+             <div class="button-outer">
+             <button class="button" id="bookButton">
+             Book your first free consultation
+             </button>
+             </div>
+        </nav>
+     </header>
+     <main>
+        <section  id="home-section" class="banner-section">
+            <div class="banner">
+                <h1>Connect with your doctor and <br>schedule your checkup</h1>
+                <p>Stay on top of your health by connecting <br>with your doctor and esily scheduling a check-up</p>
+                <p>💌LIVE A HEALTHIER LIFE.💌</p>
+            </div>
+        </section>
+        <section class="features-section">
+        <div class="feature">
+            <h3>⌕ Search Doctor</h3>
+            <p>Find the best doctor <br>for your check-up</p>
+        </div>
+
+        <div class="feature">
+            <h3>▦ Appointment</h3>
+            <p>Schedule a visit to a <br>healthcare professional</p>
+        </div>
+
+        <div class="feature">
+            <h3>♡ Get Solution</h3>
+            <p>Get professional medical solutions<br> from our expert doctor</p>
+        </div>
+       </section>
+       <section class="aboutus" id="about-us-section">
+           <div class="section">
+               <h1>🏥ABOUT<br>US🩺</h1>
+           </div>
+           <div class="section-feature">
+               <h1>24/7 Facility</h1>
+               <p>MediSlot makes appointment scheduling convenient and accessible around the clock. Patients can explore doctor profiles, check available appointment slots, and book their preferred appointments anytime, from anywhere. Our platform is designed to make healthcare scheduling simple, flexible and hassle-free, whenever you need it. 💙</p>
+           </div>
+           <div class="section-feature">
+                <h1>Online prescription upload</h1>
+                <p>MediSlot makes managing prescriptions easier by allowing patients to upload their prescriptions online. Patients can securely submit their prescription details through the platform, making it convenient to keep their medical information organized and accessible whenever needed.</p>
+           </div>
+           <div class="section-feature">
+                <h1>Free first consultation</h1>
+                <p>MediSlot helps patients take the first step towards better health by offering a free initial consultation. Patients can connect with healthcare professionals, discuss their health concerns, and receive basic guidance without any consultation fee. This makes it easier to understand their healthcare needs and choose the right treatment.</p>
+           </div>
+           <div class="section-feature">
+                <h1>Consultation with authorised doctors</h1>
+                <p>MediSlot helps patients connect with authorized and qualified doctors for reliable healthcare guidance. Patients can explore doctor profiles, check their specializations, and schedule appointments with trusted medical professionals. Our platform aims to make accessing professional healthcare simple, convenient, and hassle-free.</p>
+           </div>
+           <div class="section-feature">
+                <h1>Customer-feedback</h1>
+                <p>Medislot improves its service by customers feedback.We value every single feedback for your consultation.</p>
+           </div>
+       </section>
+       <section class="our-services" id="services-section">
+           <div class="section">
+                <h1>OUR<br>SERVICES💊</h1>
+           </div>
+           <div class="section-feature">
+                  <h1>Fill your details</h1>
+                  <div class="section-container">
+                       <input type="text" id="patientName" placeholder="Enter your name">
+
+                       <input type="number" id="age" placeholder="Enter your age">
+
+                       <input type="date" id="dob">
+
+                       <input type="email" id="email" placeholder="Enter email">
+
+                       <input type="text" id="address" placeholder="Enter your address">
+
+                       <select id="disability">
+                          <option value="">Select</option>
+                          <option value="Yes">Yes</option>
+                          <option value="No">No</option>
+                       </select>
+
+                      <input type="text" id="disabilityDetails"
+                      placeholder="Enter disability" style="display:none">
+                </div>
+           </div>
+           <div class="section-feature">
+                <h1>Search for your Doctor🧑‍⚕️</h1>
+                <div class="section-container">
+                 <select id="specialization">
+                    <option value="">Select Specialization</option>
+                    <option>Cardiology</option>
+                    <option>Neurology</option>
+                    <option>Dermatology</option>
+                    <option>Pediatrics</option>
+                    <option>Orthopedics</option>
+                    <option>Ophthalmology</option>
+                    <option>Psychiatry</option>
+                    <option>Gynecology</option>
+                    <option>ENT</option>
+                    <option>General Medicine</option>
+                 </select>
+                 <button class="button" id="searchBtn">Search for doctors</button>
+                 <select id="rating">
+                    <option value="">Sort by rating⭐</option>
+                    <option>low to high</option>
+                    <option>high to low</option>
+                 </select>
+                 </div>
+                 <div id="doctorResults"></div>
+           </div>
+           <div class="section-feature">
+                 <h1>Book your call</h1>
+                 <div class="section-container">
+                    <select id="callType">
+                        <option value="">Call type📞</option>
+                        <option>audio</option>
+                        <option>video</option>
+                    </select>
+                    <select id="residence">
+                        <option value="">residence type</option>
+                        <option>urban</option>
+                        <option>rural</option>
+                        <option>urban-rural</option>
+                    </select>
+                    <label>Select payment type</label>
+                    <select id="payment">
+                        <option value=""></option>
+                        <option>G-pay</option>
+                        <option>Razor-pay</option>
+                        <option>paytm</option>
+                        <option>creditcard</option>
+                        <option>Debitcard</option>
+                    </select>
+                    <button class="button" id="callButton">Book your call</button>
+                 </div>
+           </div>
+           <div class="section-feature">
+                 <h1>Prescription details</h1>
+                 <div class="section-container">
+                    <label>Name of your doctor</label><input type="text">
+                    <label>Doctor code</label><input type="number">
+                    <label>Duration of call</label><input type="time">
+                    <label>call ID</label><input type="number">
+                    <textarea id="prescriptionText"
+                    placeholder="Enter your problem"></textarea>
+                    <button class="button" id="prescriptionButton">Download prescription</button>
+                 </div>
+           </div>
+           <div class="section-feature">
+                 <h1>Feedback</h1>
+                 <p>Please give your feedback for better experience.</p>
+                 <div class="section-container">
+                    <label>Write your feedback here....</label>
+                    <input type="text" id="feedback">
+                    <label>Rate your call⭐</label>
+                    <select id="feedbackRating">
+                        <option value=""></option>
+                        <option>⭐⭐⭐⭐⭐</option>
+                        <option>⭐⭐⭐⭐</option>
+                        <option>⭐⭐⭐</option>
+                        <option>⭐⭐</option>
+                        <option>⭐</option>
+                    </select>
+                    <button class="button" id="submitFeedback">Submit</button>
+                 </div>
+           </div>
+       </section>
+       <section id="contact-section" class="contact">
+          <div class="section">
+            <h1>CONTACT <br> US📞</h1>
+          </div>
+          <div class="contact-container">
+
+        <div class="contact-image">
+            <img src="doctor-team.png" alt="Our medical team">
+        </div>
+
+        <div class="contact-details">
+
+            <h2>We're here to help you!</h2>
+            <p>Get in touch with MediSlot for your healthcare needs.</p>
+
+            <div class="contact-card">
+                <span>📞</span>
+                <div>
+                    <h3>Contact 1</h3>
+                    <p>1111122222</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <span>📞</span>
+                <div>
+                    <h3>Contact 2</h3>
+                    <p>3333344444</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <span>📧</span>
+                <div>
+                    <h3>Email us</h3>
+                    <p>medislot@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        </div>
+       </section>
+     </main>
+     <footer class="footer-section">
+          <h1>Thankyou for visiting MediSlot🩺💌</h1>
+          <div class="footer-follow">
+            <p>Twitter 𝕏: <br>medislot@twitter</p>
+            <p>Instagram 📸: <br> MediSlot-Life Saver</p>
+            <p>Onine medicine 💊:<br> MediSlot-Online medicine platform</p>
+          </div>
+     </footer>
+     <script src="script.js"></script>
+</body>
+</html>
